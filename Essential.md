@@ -1,0 +1,1 @@
+MongoDB connection string - mongodb+srv://greshanamarakoon_db_user:<db_password>@cluster0.d8iiktz.mongodb.net/?appName=Cluster0
